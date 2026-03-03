@@ -35,7 +35,7 @@ export default function Home() {
               {
                 title: "Mongolisk buffé",
                 desc: "Fredagar och lördagar 17–20:30. Plocka dina råvaror och såser – våra kockar tillagar allt framför dig. 235 kr per person.",
-                img: "https://images.unsplash.com/photo-1569058242567-93de6f36f8eb?w=600",
+                img: "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=600",
               },
               {
                 title: "Sushi & À la carte",
